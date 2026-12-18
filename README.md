@@ -1,6 +1,6 @@
 # Hi, I'm Peshal
 
-Computer Engineering Technology major graduate from the University of West Alabama, focused on AI engineering, backend systems, and data infrastructure.
+Computer Engineering Technology graduate from the University of West Alabama, focused on AI engineering, backend systems, and data infrastructure.
 
 ## What I'm Building
 
